@@ -1,0 +1,24 @@
+{
+    "name": "zsoltkiss/color-preview",
+    "description": "Sample lib generating html page with user defined background color",
+    "type": "library",
+    "require": {
+        "twig/twig": "^3.27"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.2"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Zsoltkiss\\ColorPreview\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Zsolt Kiss",
+            "email": "kissrudolfzsolt@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
